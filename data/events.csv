@@ -1,0 +1,21 @@
+station_id,datetime,event_name
+C,2025-10-16 16:00:00,Conference
+A,2025-10-25 18:00:00,Exhibition
+B,2025-10-17 11:00:00,Marathon
+C,2025-10-12 16:00:00,Marathon
+B,2025-10-18 11:00:00,Conference
+C,2025-10-22 16:00:00,Conference
+A,2025-10-28 09:00:00,Exhibition
+C,2025-10-22 05:00:00,Concert
+C,2025-10-10 09:00:00,Concert
+B,2025-10-18 16:00:00,Conference
+B,2025-10-09 14:00:00,Marathon
+B,2025-10-14 23:00:00,Marathon
+D,2025-10-03 20:00:00,Sports
+B,2025-10-22 08:00:00,Sports
+A,2025-10-16 07:00:00,Exhibition
+C,2025-10-29 13:00:00,Sports
+B,2025-10-04 17:00:00,Concert
+B,2025-10-13 05:00:00,Marathon
+A,2025-10-03 10:00:00,Concert
+D,2025-10-09 06:00:00,Sports
